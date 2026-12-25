@@ -3,6 +3,7 @@
 # Policy is assigned by RULE-SET in sr_ru_extended.conf: PROXY.
 
 DOMAIN,api.zenmoney.app
+DOMAIN,kino.watch
 DOMAIN,o315582.ingest.sentry.io
 DOMAIN-SUFFIX,app-analytics-services.com
 DOMAIN-SUFFIX,app-measurement.com
