@@ -4,7 +4,9 @@
 # Identifiable torrent traffic is kept DIRECT; see the main config guard.
 
 DOMAIN,invest-public-api.tinkoff.ru
+DOMAIN,lazyshop.app
 DOMAIN,sandbox-invest-public-api.tinkoff.ru
+DOMAIN,unagrande.yoga
 DOMAIN-SUFFIX,2gis.ru
 DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,alfabank.ru
